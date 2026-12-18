@@ -1,0 +1,3 @@
+Computer Networks Lab - Experiment 4
+This is a sample text file used to test reliable TCP file transfer.
+It was sent from the client and received by the TCP server.

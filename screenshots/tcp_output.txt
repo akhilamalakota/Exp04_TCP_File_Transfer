@@ -1,0 +1,9 @@
+--- TCP SERVER WINDOW ---
+TCP File Server listening on port 5001...
+Connected by: ('127.0.0.1', 59203)
+Received sample.txt (168 bytes)
+
+--- TCP CLIENT WINDOW ---
+Enter the full path of the file to send: C:\Users\akhil\CN_Lab_Projects\Exp04_TCP_File_Transfer\sample.txtConnected to TCP server.
+Server: File received successfully
+File transfer completed.
